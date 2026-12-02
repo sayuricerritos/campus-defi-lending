@@ -8,8 +8,7 @@
 | **Student Name** | Sayuri Perez Cerritos |
 | **Student ID** | 000820940 |
 | **Section** | Topics in MA/CS |
-| **Repository / Submission Link** | Submitted via course LMS (.zip archive) |
-| **Course** | Blockchain and Decentralized Application Development |
+| **Repository / Submission Link** | [https://github.com/sayuricerritos/campus-defi-lending](https://github.com/sayuricerritos/campus-defi-lending) |
 | **Network** | Ethereum Sepolia Testnet (Chain ID `11155111` / `0xaa36a7`) |
 
 **Abstract.** This project implements an over-collateralized lending protocol on the Ethereum Sepolia testnet. Users lock `CAMP` tokens as collateral, borrow the protocol stablecoin `cUSD` up to a 50% loan-to-value limit, and can be liquidated by third parties when their position exceeds a 75% threshold. Four Solidity contracts provide the on-chain logic, and a React frontend gives users a ledger-style interface for the whole lifecycle: deposit, borrow, repay, withdraw and liquidate. All nine required tests were executed on Sepolia.
