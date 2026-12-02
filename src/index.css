@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-mono: "JetBrains Mono", "IBM Plex Mono", ui-monospace, Consolas, monospace;
+
+  --color-paper: #faf0f2;
+  --color-tab: #f3e1e5;
+  --color-hair: #e5c6cd;
+  --color-card: #fffdfd;
+  --color-edge: #c99aa6;
+  --color-dusty: #9d5c6e;
+  --color-ink: #2e1a21;
+  --color-muted: #7a5661;
+  --color-cocoa: #3d242c;
+  --color-rose: #f4a7b9;
+  --color-rose-deep: #e87a90;
+  --color-sage: #2e6f40;
+  --color-amber: #9a5b13;
+  --color-crimson: #a62639;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-serif);
+  font-size: 17px;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--color-rose);
+  color: var(--color-ink);
+}
+
+input::placeholder {
+  color: #c9a7b0;
+}
+
+@keyframes drop-in {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.toast-in {
+  animation: drop-in 0.2s ease-out;
+}

@@ -1,0 +1,21 @@
+# dependencies & build output
+node_modules/
+dist/
+
+# secrets / private keys
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.keystore
+keystore/
+*private*key*
+*secret*
+mnemonic*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
